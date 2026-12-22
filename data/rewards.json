@@ -29,10 +29,10 @@
   "marketCap": null,
   "liquidity": null,
   "volume24h": null,
-  "updatedAt": "2026-12-22T11:23:13.362Z",
+  "updatedAt": "2026-12-22T18:09:25.352Z",
   "meta": {
     "synced": false,
-    "blocksBehind": 21545422,
-    "kexPriceUsd": 0.0009983
+    "blocksBehind": 21667284,
+    "kexPriceUsd": 0.0009791
   }
 }
